@@ -14,11 +14,12 @@ Building technology that solves real-world problems.
 <br/>
 
 <a href="https://github.com/itsme-sagar">
-<img src="https://img.shields.io/badge/GITHUB-itsme--sagar-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://komarev.com/ghpvc/?username=itsme-sagar">
-<img src="https://img.shields.io/badge/PROFILE-ITS%20ME%20SAGAR-8B5CF6?style=for-the-badge"/>
+<a href="https://github.com/itsme-sagar">
+  <img src="https://img.shields.io/badge/ITSME--SAGAR-8B5CF6?style=for-the-badge" />
 </a>
+<img src="https://komarev.com/ghpvc/?username=itsme-sagar&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
 
 </div>
 
