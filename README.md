@@ -1,124 +1,143 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Sagar Dhakal
+<img src="https://raw.githubusercontent.com/itsme-sagar/itsme-sagar/main/assets/tefula-github-banner-1228x172.png" width="100%" alt="Sagar Dhakal - TEFULA Banner"/>
 
-### 💻 Computer Engineering Student | Full-Stack Developer | Tech Enthusiast
+<br/>
 
-Building technology that solves real-world problems.
+### Computer Engineering Student | Full-Stack Developer | AI/ML Explorer
+
+Building practical technology. Exploring new possibilities. Creating impact.
 
 [![GitHub](https://img.shields.io/badge/GitHub-itsme--sagar-181717?style=for-the-badge&logo=github)](https://github.com/itsme-sagar)
-[![Profile Views](https://komarev.com/ghpvc/?username=itsme-sagar&style=for-the-badge&color=7B61FF&label=PROFILE+VIEWS)](https://github.com/itsme-sagar)
+[![Profile Views](https://komarev.com/ghpvc/?username=itsme-sagar&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS)](https://github.com/itsme-sagar)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.E. Computer Engineering student at **KPR Institute of Engineering and Technology, Coimbatore**.
-- 💻 Passionate about Full-Stack Development and building innovative applications.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Cybersecurity.
-- 🌐 Interested in Web Development, Backend Engineering and Cloud Technologies.
-- 🚀 Building **TEFULA — Techno Fusion Labs**.
-- 🌱 Currently learning Java, DSA, AI and Cloud Computing.
+Hi! I'm **Sagar Dhakal**, a Computer Engineering student at **KPR Institute of Engineering and Technology, Coimbatore**.
+
+I enjoy developing applications, exploring emerging technologies and turning ideas into practical software solutions.
+
+- 🎓 B.E. Computer Engineering
+- 💻 Interested in Full-Stack Web Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🔐 Interested in Cybersecurity
+- ☁️ Learning Cloud Computing and DevOps
+- 🚀 Building **TEFULA — Techno Fusion Labs**
+- 🌱 Currently improving Java, DSA and software engineering skills.
+- 🇳🇵 Proudly representing Nepal.
 
 > "Dream big. Build bigger. Keep innovating."
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Arsenal
+
+<div align="center">
 
 ### Programming Languages
 
-<p>
 <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css" />
-</p>
 
 ### Frontend Development
 
-<p>
 <img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,vite" />
-</p>
 
 ### Backend Development
 
-<p>
 <img src="https://skillicons.dev/icons?i=flask,nodejs,express" />
-</p>
 
-### Database & Tools
+### Databases & Development Tools
 
-<p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,docker,vscode" />
-</p>
+
+</div>
 
 ### Areas of Interest
 
-`Artificial Intelligence` `Machine Learning` `Cybersecurity` `Cloud Computing` `Full Stack Development`
+`Artificial Intelligence` · `Machine Learning` · `Cybersecurity` · `Cloud Computing` · `Full-Stack Development`
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
-
-### 🛒 SmartStore
-
-Inventory and Sales Management System.
-
-**Tech:** Web Technologies
-
-[View Repository](https://github.com/itsme-sagar/SmartStore)
-
-</td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🛡️ RiskGuard
 
-Predictive maintenance system for CNC machines and 3D printers using machine learning.
+**Predictive Maintenance System**
 
-**Tech:** Python, Machine Learning
+ML-powered predictive maintenance concept for CNC machines and 3D printers.
+
+- Machine learning
+- Risk prediction
+- Equipment monitoring
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📅 T-Patro (टी-पात्रो)
 
-A bilingual Nepali calendar application with BS ⇄ AD date conversion.
+**Nepali Calendar Application**
 
-**Tech:** React, TypeScript
+A bilingual Nepali calendar experience.
+
+- BS ⇄ AD conversion
+- Nepali and English dates
+- Calendar interface
 
 </td>
-<td width="50%">
+</tr>
 
-### 🌐 Personal Portfolio
+<tr>
+<td width="50%" valign="top">
 
-My personal developer portfolio showcasing my skills and projects.
+### 🛒 SmartStore
 
-[Visit Portfolio](https://github.com/itsme-sagar/sagardhakal1)
+**Inventory & Sales Management**
+
+A web-based inventory and sales management project.
+
+[View Repository →](https://github.com/itsme-sagar/SmartStore)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Developer Portfolio
+
+**Personal Portfolio Website**
+
+A personal website showcasing my profile, skills, education and projects.
+
+[View Repository →](https://github.com/itsme-sagar/sagardhakal1)
 
 </td>
 </tr>
 </table>
 
-[Explore all my repositories →](https://github.com/itsme-sagar?tab=repositories)
+<div align="center">
+
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsme-sagar?tab=repositories)
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itsme-sagar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=itsme-sagar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsme-sagar&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsme-sagar&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=itsme-sagar&theme=tokyonight&hide_border=true" />
 
@@ -126,43 +145,46 @@ My personal developer portfolio showcasing my skills and projects.
 
 ---
 
-## 🏆 Achievements & Activities
+## 📈 Contribution Activity
 
-- 💻 Participating in hackathons and technical events.
-- 🚀 Developing real-world software projects.
-- 🧠 Continuously exploring emerging technologies.
-- 🤝 Collaborating and learning with developer communities.
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=itsme-sagar&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 Current Focus
+
+- Strengthening Data Structures and Algorithms.
+- Developing full-stack applications.
+- Exploring AI-powered applications.
+- Learning cybersecurity fundamentals.
+- Understanding cloud infrastructure and DevOps.
+- Building products under the TEFULA vision.
+
+---
+
+## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/itsme-sagar">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://github.com/itsme-sagar?tab=repositories">
+<img src="https://img.shields.io/badge/Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="mailto:">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br/><br/>
+
+### 💜 TEFULA — Techno Fusion Labs
+
+**Innovating Ideas. Building Technology. Creating Impact.**
+
+<br/>
+
+⭐ Thanks for visiting my profile!
 
 </div>
-
----
-
-<div align="center">
-
-### 💜 Keep Learning | Keep Building | Keep Innovating
-
-**SAGAR DHAKAL**  
-*Building the future with technology.*
-
-**TEFULA — Techno Fusion Labs**
-
-</div>
-
