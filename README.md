@@ -1,26 +1,28 @@
 
-
 <div align="center">
 
 <img src="./tefula-github-banner-1228x172.png"
      width="100%"
      alt="Sagar Dhakal - TEFULA Banner"/>
 
-</div>
+<br/>
+
+<h3>Computer Engineering Student | Full-Stack Developer | Tech Enthusiast</h3>
+
+Building technology that solves real-world problems.
 
 <br/>
 
-### Computer Engineering Student | Full-Stack Developer | AI/ML Explorer
-
-Building practical technology. Exploring new possibilities. Creating impact.
-
-[![GitHub](https://img.shields.io/badge/GitHub-itsme--sagar-181717?style=for-the-badge&logo=github)](https://github.com/itsme-sagar)
-[![Profile Views](https://komarev.com/ghpvc/?username=itsme-sagar&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS)](https://github.com/itsme-sagar)
+<a href="https://github.com/itsme-sagar">
+<img src="https://img.shields.io/badge/GITHUB-itsme--sagar-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://komarev.com/ghpvc/?username=itsme-sagar">
+<img src="https://img.shields.io/badge/PROFILE-ITS%20ME%20SAGAR-8B5CF6?style=for-the-badge"/>
+</a>
 
 </div>
 
 ---
-
 ## 👨‍💻 About Me
 
 Hi! I'm **Sagar Dhakal**, a Computer Engineering student at **KPR Institute of Engineering and Technology, Coimbatore**.
