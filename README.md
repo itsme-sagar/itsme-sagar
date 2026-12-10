@@ -1,7 +1,12 @@
 
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/itsme-sagar/itsme-sagar/main/assets/tefula-github-banner-1228x172.png" width="100%" alt="Sagar Dhakal - TEFULA Banner"/>
+<img src="./tefula-github-banner-1228x172.png"
+     width="100%"
+     alt="Sagar Dhakal - TEFULA Banner"/>
+
+</div>
 
 <br/>
 
