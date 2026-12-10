@@ -162,13 +162,18 @@ I enjoy developing applications, exploring emerging technologies and turning ide
 - Building innovative software products.
 
 ---
-
 ## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/itsme-sagar">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<a href="https://www.linkedin.com/in/sagardhakal1">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://sagardhakal1.com.np">
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="mailto:virtualsagardhakal@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://github.com/itsme-sagar?tab=repositories">
 <img src="https://img.shields.io/badge/Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
@@ -176,9 +181,9 @@ I enjoy developing applications, exploring emerging technologies and turning ide
 
 <br/><br/>
 
-### 💜 TEFULA — Techno Fusion Labs
+### SAGAR DHAKAL
 
-**Innovating Ideas. Building Technology. Creating Impact.**
+**A TECHY GUY.**
 
 <br/>
 
